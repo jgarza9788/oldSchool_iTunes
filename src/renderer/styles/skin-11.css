@@ -1,0 +1,116 @@
+/* iTunes 11 / 12 (2012-14): flat white, borderless buttons, a rose accent. */
+[data-skin='11'] {
+  --font: 'Helvetica Neue', Inter, 'Segoe UI', sans-serif;
+  --chrome: #f5f5f6;
+  --chrome-line: #d7d7d9;
+  --stripe: #f9f9fa;
+  --line: #ebebed;
+  --side: #fafafa;
+  --side-head: #8a8a8f;
+  --head: #fff;
+  --head-on: #f2f2f4;
+  --sel: #e0335a;
+  --accent: #e0335a;
+  --btn: #fff;
+  --btn-line: #d2d2d5;
+  --btn-on: #ececee;
+  --lcd: #fff;
+  --lcd-line: #dcdcde;
+  --radius: 5px;
+  --row-h: 24px;
+}
+[data-skin='11'] body,
+[data-skin='11'] {
+  font-family: var(--font);
+}
+[data-skin='11'] .light {
+  box-shadow: none;
+}
+[data-skin='11'] .round {
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+[data-skin='11'] .round:hover {
+  background: rgb(0 0 0 / 0.06);
+}
+[data-skin='11'] .round .icon {
+  width: 20px;
+  height: 20px;
+}
+[data-skin='11'] .round.play .icon {
+  width: 28px;
+  height: 28px;
+}
+[data-skin='11'] .lcd {
+  box-shadow: none;
+  padding-left: 0;
+  height: 50px;
+}
+[data-skin='11'] .lcd-art {
+  flex: none;
+  width: 50px;
+  height: 50px;
+  align-self: stretch;
+}
+[data-skin='11'] .lcd-idle {
+  color: #999;
+}
+[data-skin='11'] .lcd-modes {
+  display: flex;
+  flex: none;
+}
+[data-skin='11'] .scrubber input[type='range']::-webkit-slider-thumb {
+  width: 3px;
+  height: 11px;
+  margin-top: -4px;
+  transform: none;
+  background: #444;
+}
+[data-skin='11'] .search {
+  border-radius: 5px;
+  box-shadow: none;
+}
+[data-skin='11'] input[type='range']::-webkit-slider-runnable-track {
+  height: 3px;
+  border: 0;
+  background: linear-gradient(to right, #77777c var(--pct, 0%), #d4d4d7 var(--pct, 0%));
+}
+[data-skin='11'] input[type='range']::-webkit-slider-thumb {
+  margin-top: -5px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+[data-skin='11'] .scrubber input[type='range']::-webkit-slider-thumb {
+  margin-top: -4px;
+  border: 0;
+  background: #444;
+}
+[data-skin='11'] .th,
+[data-skin='11'] .td {
+  border-right: 0;
+}
+[data-skin='11'] .th {
+  color: var(--dim);
+}
+[data-skin='11'] .source-list h3 {
+  text-transform: none;
+  text-shadow: none;
+}
+[data-skin='11'] .btn {
+  box-shadow: none;
+  color: var(--accent);
+}
+[data-skin='11'] .btn.primary {
+  color: #fff;
+}
+[data-skin='11'] .album-art {
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08);
+}
+[data-skin='11'] .album-name,
+[data-skin='11'] .album-artist {
+  text-align: left;
+}
+[data-skin='11'] .album-cell.open .album-art {
+  box-shadow: 0 0 0 3px var(--accent);
+}

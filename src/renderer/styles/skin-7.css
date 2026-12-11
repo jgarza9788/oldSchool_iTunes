@@ -1,0 +1,39 @@
+/* iTunes 7 (2006): smooth grey gradients, blue-grey source list, glossy colour icons. The base look. */
+[data-skin='7'] {
+  --chrome: linear-gradient(#cacaca, #9f9f9f);
+  --chrome-line: #555;
+  --side: #d4dce5;
+  --sel: linear-gradient(#69a1e0, #2d67b8);
+  --lcd: linear-gradient(#fbfcee, #e6e9cf 60%, #dde1c2);
+}
+[data-skin='7'] .titlebar {
+  background: linear-gradient(#d9d9d9, #cacaca);
+}
+[data-skin='7'] .nav-icon {
+  color: #2f7bd6;
+}
+[data-skin='7'] .i-grid {
+  color: #7c52c7;
+}
+[data-skin='7'] .i-volume {
+  color: #d1661f;
+}
+[data-skin='7'] .i-recent,
+[data-skin='7'] .i-clock,
+[data-skin='7'] .i-heart {
+  color: #8a4bbd;
+}
+[data-skin='7'] .i-playlist {
+  color: #2a7fb8;
+}
+[data-skin='7'] .i-gear,
+[data-skin='7'] .i-server {
+  color: #5d6b7c;
+}
+[data-skin='7'] .nav-item.on .nav-icon {
+  color: #fff;
+}
+[data-skin='7'] .round {
+  background: linear-gradient(#fff, #e9e9e9 45%, #bdbdbd 55%, #dcdcdc);
+  border-color: #555;
+}

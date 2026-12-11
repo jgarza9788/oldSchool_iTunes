@@ -1,0 +1,314 @@
+/*
+ * Dark versions of all four skins. First what they share, then what makes each one itself.
+ * Selectors carry [data-theme='dark'] twice over where needed so they beat the light skin files.
+ */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+[data-theme='dark'][data-skin] {
+  --text: #e6e6e8;
+  --dim: #98989f;
+  --chrome-text: #dedee0;
+  --content: #1e1f22;
+  --stripe: #26272b;
+  --line: #34353a;
+  --head: linear-gradient(#3c3d42, #2c2d31);
+  --head-on: linear-gradient(#3f5f8a, #2c4568);
+  --btn: linear-gradient(#5a5b60, #3b3c41);
+  --btn-line: #121214;
+  --btn-on: linear-gradient(#2a2b2f, #45464b);
+  --lcd-text: #e2e6d6;
+  --lcd-line: #0e0e0e;
+}
+[data-theme='dark'] .round {
+  color: #ececee;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14), 0 1px 1px rgb(255 255 255 / 0.06);
+}
+[data-theme='dark'] .source-list h3,
+[data-theme='dark'] .titlebar,
+[data-theme='dark'] .toolbar,
+[data-theme='dark'] .statusbar {
+  text-shadow: none;
+}
+[data-theme='dark'] .lcd {
+  box-shadow: inset 0 1px 4px rgb(0 0 0 / 0.6), 0 1px 0 rgb(255 255 255 / 0.08);
+}
+[data-theme='dark'] input[type='range']::-webkit-slider-runnable-track {
+  border-color: #000;
+  background: linear-gradient(to right, #b9babf var(--pct, 0%), #4a4b50 var(--pct, 0%));
+}
+[data-theme='dark'] .scrubber input[type='range']::-webkit-slider-thumb {
+  background: #f0f0f0;
+}
+[data-theme='dark'] .search,
+[data-theme='dark'] input:not([type='range'], [type='checkbox']),
+[data-theme='dark'] select {
+  background: #17181a;
+  border-color: #55565c;
+  color: var(--text);
+}
+[data-theme='dark'] .search input:not([type='range']) {
+  background: transparent;
+  color: var(--text);
+}
+[data-theme='dark'] .tool:hover:not(:disabled) {
+  background: rgb(255 255 255 / 0.1);
+}
+[data-theme='dark'] .like.on {
+  color: #ff6b86;
+}
+[data-theme='dark'] .status.error,
+[data-theme='dark'] .form-error {
+  color: #ff8a80;
+}
+
+/* preferences, menus and the sheet */
+[data-theme='dark'] .prefs-page {
+  background: #191a1c;
+}
+[data-theme='dark'] .prefs-window,
+[data-theme='dark'] .sheet {
+  background: #2a2b2f;
+  border-color: #47484e;
+  color: var(--text);
+}
+[data-theme='dark'] .prefs-tabs {
+  border-color: #47484e;
+}
+[data-theme='dark'] .prefs-tabs a.on {
+  background: rgb(255 255 255 / 0.12);
+}
+[data-theme='dark'] .skin-card,
+[data-theme='dark'] .server-list li {
+  background: #34353a;
+  border-color: #47484e;
+}
+[data-theme='dark'] .skin-card.on {
+  border-color: var(--accent);
+}
+[data-theme='dark'] .skin-card small,
+[data-theme='dark'] .skin-card .blurb,
+[data-theme='dark'] .server-main small,
+[data-theme='dark'] .badge,
+[data-theme='dark'] .menu-note {
+  color: var(--dim);
+}
+[data-theme='dark'] .menu {
+  background: rgb(46 47 52 / 0.98);
+  border-color: #55565c;
+  color: var(--text);
+}
+[data-theme='dark'] .menu button:hover {
+  color: #fff;
+}
+[data-theme='dark'] .menu hr {
+  border-color: #4a4b51;
+}
+[data-theme='dark'] .submenu {
+  background: rgb(0 0 0 / 0.2);
+}
+[data-theme='dark'] .np-actions .btn {
+  color: var(--text);
+}
+.segmented.appearance button {
+  width: auto;
+  padding: 0 14px;
+}
+
+/* the little drawings of each version */
+[data-theme='dark'] .preview .pv-main {
+  background: repeating-linear-gradient(#1e1f22 0 6px, #2b2d33 6px 12px);
+}
+[data-theme='dark'] .preview .pv-side {
+  background: #303238;
+  border-color: #55565c;
+}
+[data-theme='dark'] .preview .pv-bar {
+  background: linear-gradient(#55565b, #38393d);
+}
+[data-theme='dark'] .pv-4 .pv-bar {
+  background: repeating-linear-gradient(#55565a 0 1px, #47484c 1px 2px);
+}
+[data-theme='dark'] .preview .pv-bar em {
+  background: #23261c;
+  border-color: #555;
+}
+[data-theme='dark'] .pv-11 .pv-bar {
+  background: #2a2a2d;
+}
+[data-theme='dark'] .pv-11 .pv-tabs {
+  background: linear-gradient(#ff4d73, #ff4d73) center / 30px 5px no-repeat #1c1c1e;
+}
+[data-theme='dark'] .pv-11 .pv-main {
+  background: linear-gradient(90deg, #a65f50 0 25%, #1c1c1e 25% 30%, #5c6d92 30% 55%, #1c1c1e 55% 60%, #5a8a6c 60% 85%, #1c1c1e 85%);
+}
+
+/* ------------------------------------------------------------ iTunes 4: gunmetal and Aqua graphite */
+[data-theme='dark'][data-skin='4'] {
+  --chrome: repeating-linear-gradient(180deg, rgb(255 255 255 / 0.055) 0 1px, rgb(0 0 0 / 0.09) 1px 2px, rgb(255 255 255 / 0.015) 2px 3px), linear-gradient(90deg, #35363a, #4a4b50 22%, #393a3e 48%, #4d4e53 74%, #37383c);
+  --chrome-line: #101011;
+  --side: #1e1f22;
+  --side-head: #bbb;
+  --stripe: #222a38;
+  --head: linear-gradient(#4b4c51, #393a3f 50%, #303136 51%, #3a3b40);
+  --head-on: linear-gradient(#4c79ab, #345e90 50%, #284f80 51%, #3b6a9f);
+  --sel: #2f63b8;
+  --accent: #5c9cf0;
+  --btn: linear-gradient(#696a6f, #4c4d52 50%, #38393e 51%, #4a4b50);
+  --lcd: linear-gradient(#2b3020, #20241a);
+}
+[data-theme='dark'][data-skin='4'] .sidebar,
+[data-theme='dark'][data-skin='4'] .main {
+  border-color: #0c0c0d;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.12);
+}
+[data-theme='dark'][data-skin='4'] .round {
+  background: radial-gradient(circle at 50% 22%, #8d8e93, #56575c 38%, #25262a 82%, #4a4b50);
+}
+[data-theme='dark'][data-skin='4'] .th,
+[data-theme='dark'][data-skin='4'] .td {
+  border-right-color: var(--line);
+}
+[data-theme='dark'][data-skin='4'] .row.sel .td {
+  border-right-color: rgb(255 255 255 / 0.25);
+}
+[data-theme='dark'][data-skin='4'] .btn.primary {
+  background: linear-gradient(#6aa8ee, #2f74cc 50%, #1f5fb3 51%, #3d86da);
+  border-color: #0f2f5c;
+  color: #fff;
+}
+[data-theme='dark'][data-skin='4'] input[type='range']::-webkit-slider-thumb {
+  background: radial-gradient(circle at 50% 25%, #e4e4e6, #8c8d92 55%, #4b4c50);
+}
+[data-theme='dark'][data-skin='4'] .scrubber input[type='range']::-webkit-slider-thumb {
+  background: #e2e8c8;
+}
+[data-theme='dark'][data-skin='4'] .nav-icon {
+  color: #78a8e8;
+}
+[data-theme='dark'][data-skin='4'] .i-heart {
+  color: #b292e8;
+}
+[data-theme='dark'][data-skin='4'] .i-playlist {
+  color: #6cc07c;
+}
+[data-theme='dark'][data-skin='4'] .nav-item.on .nav-icon {
+  color: #fff;
+}
+
+/* ------------------------------------------------------------ iTunes 7: charcoal gradients, blue-black source list */
+[data-theme='dark'][data-skin='7'] {
+  --chrome: linear-gradient(#4a4b50, #2b2c30);
+  --chrome-line: #0b0b0c;
+  --side: #262b34;
+  --side-head: #8d99ab;
+  --sel: linear-gradient(#4c85cc, #24549a);
+  --accent: #5c9cf0;
+  --lcd: linear-gradient(#303425, #23261b 60%, #1f2218);
+}
+[data-theme='dark'][data-skin='7'] .titlebar {
+  background: linear-gradient(#55565b, #4a4b50);
+}
+[data-theme='dark'][data-skin='7'] .round {
+  background: linear-gradient(#6c6d72, #505156 45%, #333438 55%, #47484d);
+  border-color: #0d0d0e;
+}
+[data-theme='dark'][data-skin='7'] .nav-icon {
+  color: #62a6f2;
+}
+[data-theme='dark'][data-skin='7'] .i-grid,
+[data-theme='dark'][data-skin='7'] .i-recent,
+[data-theme='dark'][data-skin='7'] .i-clock,
+[data-theme='dark'][data-skin='7'] .i-heart {
+  color: #b58cec;
+}
+[data-theme='dark'][data-skin='7'] .i-volume {
+  color: #f2944f;
+}
+[data-theme='dark'][data-skin='7'] .i-gear,
+[data-theme='dark'][data-skin='7'] .i-server {
+  color: #98a6ba;
+}
+[data-theme='dark'][data-skin='7'] .nav-item.on .nav-icon {
+  color: #fff;
+}
+
+/* ------------------------------------------------------------ iTunes 10: neutral graphite, monochrome */
+[data-theme='dark'][data-skin='10'] {
+  --chrome: linear-gradient(#444444, #2e2e2e);
+  --chrome-line: #0e0e0e;
+  --content: #1d1d1d;
+  --stripe: #252525;
+  --line: #333;
+  --side: #262626;
+  --side-head: #8f8f8f;
+  --sel: linear-gradient(#6c7a8f, #46546a);
+  --accent: #8fa9cc;
+  --head: linear-gradient(#3a3a3a, #2b2b2b);
+  --head-on: linear-gradient(#505c6e, #3a4556);
+  --btn: linear-gradient(#585858, #3a3a3a);
+  --lcd: linear-gradient(#2e3029, #232520);
+}
+[data-theme='dark'][data-skin='10'] .toolbar {
+  box-shadow: inset 0 1px 0 #5a5a5a;
+}
+[data-theme='dark'][data-skin='10'] .round {
+  border-color: #111;
+}
+[data-theme='dark'][data-skin='10'] .nav-icon {
+  color: #a4a4a4;
+}
+[data-theme='dark'][data-skin='10'] .nav-item.on .nav-icon {
+  color: #fff;
+}
+[data-theme='dark'][data-skin='10'] .tool.on {
+  color: #79b4ff;
+}
+
+/* ------------------------------------------------------------ iTunes 11: flat near-black with the rose accent */
+[data-theme='dark'][data-skin='11'] {
+  --chrome: #262628;
+  --chrome-line: #3a3a3d;
+  --content: #1a1a1c;
+  --stripe: #212124;
+  --line: #2f2f32;
+  --side: #202022;
+  --side-head: #8e8e93;
+  --head: #1a1a1c;
+  --head-on: #28282b;
+  --sel: #d92e55;
+  --accent: #ff4d73;
+  --btn: #2c2c2f;
+  --btn-line: #48484c;
+  --btn-on: #3a3a3e;
+  --lcd: #1c1c1e;
+  --lcd-line: #3d3d41;
+  --lcd-text: #ececee;
+}
+[data-theme='dark'][data-skin='11'] .round {
+  background: none;
+  box-shadow: none;
+}
+[data-theme='dark'][data-skin='11'] .round:hover {
+  background: rgb(255 255 255 / 0.1);
+}
+[data-theme='dark'][data-skin='11'] .lcd {
+  box-shadow: none;
+}
+[data-theme='dark'][data-skin='11'] input[type='range']::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, #c7c7cc var(--pct, 0%), #48484c var(--pct, 0%));
+}
+[data-theme='dark'][data-skin='11'] input[type='range']::-webkit-slider-thumb {
+  border-color: #000;
+  background: #d8d8dc;
+}
+[data-theme='dark'][data-skin='11'] .scrubber input[type='range']::-webkit-slider-thumb {
+  border: 0;
+  background: #f0f0f2;
+}
+[data-theme='dark'][data-skin='11'] .album-art {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1);
+}
+[data-theme='dark'][data-skin='11'] .album-cell.open .album-art {
+  box-shadow: 0 0 0 3px var(--accent);
+}
